@@ -1,0 +1,22 @@
+{
+  "name": "planmd",
+  "version": "0.1.0",
+  "description": "CLI renderer for Plans.md files — kanban HTML output from GFM tables",
+  "type": "module",
+  "bin": {
+    "planmd": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "dev": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.html
+!tests/fixtures/*.html
+.DS_Store
